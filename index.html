@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Dear Piddi❤️</title>
+
+<!-- Romantic Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  text-align:center;
+  color:white;
+  background: linear-gradient(45deg,#ff758c,#ff7eb3,#ffb199);
+  overflow:hidden;
+}
+
+.container{
+  margin-top:120px;
+}
+
+h1{
+  font-size:60px;
+  font-weight:600;
+}
+
+p{
+  font-size:24px;
+}
+
+/* Beautiful buttons instead of plain links */
+a{
+  display:inline-block;
+  margin:15px;
+  padding:15px 30px;
+  font-size:22px;
+  text-decoration:none;
+  color:#ff4d6d;
+  background:white;
+  border-radius:40px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+  transition:0.3s;
+}
+
+a:hover{
+  background:#ff4d6d;
+  color:white;
+  transform:scale(1.08);
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Background Music -->
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+<h1>Aur Piddi Ji ki Haal chal😁❤️</h1>
+<p>I created a small website especially for you as a thoughtful and personal gesture, putting in time and effort to make something simple yet meaningful just for you.</p>
+
+<a href="story.html">Our Proposal Story 💌</a>
+<a href="gallery.html">Memories bn gayi 📸</a>
+<a href="reasons.html">Why I Love You ❤️</a>
+<a href="letter.html">Love Letter 💌</a>
+<a href="firsts.html">Yeh Moment Humara hai 🥰</a>
+<a href="future.html">Our Future Plans 🔮</a>
+<a href="quiz.html">Love Quiz 🎮</a>
+<a href="surprise.html">Final Surprise 💍</a>
+<a href="end.html">The Ending 👑</a>
+</div>
+
+<!-- 💕 Floating Hearts -->
+<script>
+function createHeart(){
+  const heart=document.createElement("div");
+  heart.innerHTML="💖";
+  heart.style.position="fixed";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.top="-10px";
+  heart.style.fontSize="24px";
+  heart.style.animation="fall 5s linear";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),5000);
+}
+setInterval(createHeart,300);
+
+const style=document.createElement('style');
+style.innerHTML=`@keyframes fall { to { transform: translateY(110vh); opacity:0; }}`;
+document.head.appendChild(style);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Why I Love You ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:linear-gradient(to right,#ff9a9e,#fad0c4);
+  text-align:center;
+  color:white;
+}
+
+h1{
+  margin-top:40px;
+  font-size:45px;
+}
+
+ul{
+  list-style:none;
+  padding:0;
+  margin-top:40px;
+}
+
+li{
+  font-size:24px;
+  margin:18px;
+}
+a{
+  display:block;
+  margin:40px;
+  color:white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Music -->
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<h1>Why I Love You 💖</h1>
+
+<p style="max-width:800px;margin:auto;font-size:24px;line-height:1.9;">
+
+From the moment you walked into my day,  <br>
+All of my worries just melted away,  <br>
+Your smile turned grey skies into blue,  <br>
+My happiest place is right next to you.  <br>
+<br>
+Your laughter dances like songs in the air,  <br>
+A melody gentle, beyond compare,  <br>
+In every heartbeat your name feels right,  <br>
+You are my morning and my night.  <br>
+<br>
+If life is a journey through time and space,  <br>
+I’ll walk every road just holding your hand in place,  <br>
+In every lifetime my choice will be true,  <br>
+Again and forever, I’ll choose only you. ❤️<br>
+
+</p>
+
+<!-- 💕 Hearts -->
+<script>
+function createHeart(){
+ const heart=document.createElement("div");
+ heart.innerHTML="💖";
+ heart.style.position="fixed";
+ heart.style.left=Math.random()*100+"vw";
+ heart.style.top="-10px";
+ heart.style.fontSize="24px";
+ heart.style.animation="fall 5s linear";
+ document.body.appendChild(heart);
+ setTimeout(()=>heart.remove(),5000);
+}
+setInterval(createHeart,300);
+const style=document.createElement('style');
+style.innerHTML=`@keyframes fall { to { transform: translateY(110vh); opacity:0; }}`;
+document.head.appendChild(style);
+</script>
+
+<a href="index.html">⬅ Back Home</a>
+
+</body>
+</html>

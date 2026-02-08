@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Our Proposal Story 💌</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  color:white;
+  background: linear-gradient(to right,#1d2b64,#f8cdda);
+  padding:40px;
+  text-align:center;
+}
+
+h1{font-size:45px;}
+
+#text{
+  max-width:900px;
+  margin:auto;
+  font-size:22px;
+  line-height:1.8;
+}
+
+button{
+  margin-top:30px;
+  padding:15px 35px;
+  font-size:20px;
+  border:none;
+  border-radius:40px;
+  background:white;
+  color:#ff4d6d;
+  cursor:pointer;
+}
+
+a{color:white; display:block; margin-top:40px;}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Music -->
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<h1>The Proposal Story 💖 23 December 2025</h1>
+
+<div id="text"></div>
+
+<button onclick="reply()">Her Reply 👀</button>
+
+<script>
+let story = `Koi overdramatic idiot hi hoga jo kahega ki aapke dil ke daftar mein placement lag sakti hai, but kehte hain na, ye sab time time ka game hota hai — aur shayad isi game ne humein ek dating app par memes swipe karte-karte mila diya, jahan mazaak-mazaak mein ek game start hua ki mujhe ek poem likhkar impress karna tha aur agar aap impress ho jaati ho to Instagram follow milega, jo honestly mil bhi gaya; phir kal Eco Park ki walk mein jab maine notice kiya ki aapke pairon mein pain ho raha hai, to aapki sandals mere haathon mein aa gayi aur bare foot chalna bhi oddly special lagne laga, time kam hone ki wajah se cafe mein order karke baithna possible nahi hua, lekin destiny ne common washroom ke paas ek unexpected surprise rakh chhodha, jab aapne dheere se kaha “Aakashi thoda niche aana…” aur boom — not once, actually twice — woh kisses sirf ek moment nahi balki ek yaad ban gaye,
+To bataiye Sakshi ji kya aapke Dil ke office mein CEO ki placement lagegi?`;
+
+let i=0;
+function type(){
+ if(i<story.length){
+  document.getElementById("text").innerHTML+=story.charAt(i);
+  i++; setTimeout(type,35);
+ }
+}
+type();
+
+function reply(){
+ alert("Introducing the monarch of my heart 👑\nTHE CAPTAIN... THE LORD... THE MYTH... AAKASHI ❤️");
+}
+</script>
+
+<!-- 💕 Hearts -->
+<script>
+function createHeart(){
+ const heart=document.createElement("div");
+ heart.innerHTML="💖";
+ heart.style.position="fixed";
+ heart.style.left=Math.random()*100+"vw";
+ heart.style.top="-10px";
+ heart.style.fontSize="24px";
+ heart.style.animation="fall 5s linear";
+ document.body.appendChild(heart);
+ setTimeout(()=>heart.remove(),5000);
+}
+setInterval(createHeart,300);
+const style=document.createElement('style');
+style.innerHTML=`@keyframes fall { to { transform: translateY(110vh); opacity:0; }}`;
+document.head.appendChild(style);
+</script>
+
+<a href="index.html">⬅ Back Home</a>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Our Future 🔮</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:linear-gradient(to right,#ff9a9e,#fad0c4);
+  text-align:center;
+  color:white;
+}
+
+h1{
+  margin-top:40px;
+  font-size:45px;
+}
+
+ul{
+  list-style:none;
+  padding:0;
+  margin-top:40px;
+}
+
+li{
+  font-size:24px;
+  margin:18px;
+}
+a{display:block;margin:40px;color:white;}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Music -->
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<h1>My Intentions with You 💞</h1>
+
+<ul>
+<p style="max-width:800px;margin:auto;font-size:24px;line-height:1.9;">
+
+We’ll chase the sunsets painted gold,  <br>
+With hands together, never cold,  <br>
+Through crowded streets or skies so blue,  <br>
+Every road feels right with you.  <br>
+<br>
+We’ll write our story mile by mile,  <br>
+With midnight talks and morning smile,  <br>
+From tiny dreams to wishes grand,  <br>
+We’ll build a world hand in hand.  <br>
+<br>
+And when the years begin to fly,  <br>
+Still you and I beneath the sky,  <br>
+Through every lifetime, near or far,  <br>
+My forever wish is who you are. ❤️<br>
+
+</p>
+</ul>
+
+<!-- 💕 Hearts -->
+<script>
+function createHeart(){
+ const heart=document.createElement("div");
+ heart.innerHTML="💖";
+ heart.style.position="fixed";
+ heart.style.left=Math.random()*100+"vw";
+ heart.style.top="-10px";
+ heart.style.fontSize="24px";
+ heart.style.animation="fall 5s linear";
+ document.body.appendChild(heart);
+ setTimeout(()=>heart.remove(),5000);
+}
+setInterval(createHeart,300);
+const style=document.createElement('style');
+style.innerHTML=`@keyframes fall { to { transform: translateY(110vh); opacity:0; }}`;
+document.head.appendChild(style);
+</script>
+
+<a href="index.html">⬅ Back Home</a>
+
+</body>
+</html>

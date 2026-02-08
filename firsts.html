@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Our Firsts 🥰</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:linear-gradient(to right,#ffe6ea,#ffd1dc);
+  text-align:center;
+  color:#444;
+}
+
+h1{
+  margin-top:40px;
+  font-size:45px;
+}
+
+ul{
+  list-style:none;
+  padding:0;
+  margin-top:40px;
+}
+
+li{
+  font-size:24px;
+  margin:18px;
+}
+a{display:block;margin:40px;}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Music -->
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<h1>Our Moments 💕</h1>
+
+<ul>
+<li>Matches made in heaven 💌 Schmooze</li>
+<li>First chat 📱 Schmooze Poem, Insta, (Terminate),  Aakansha, (Terminate), Snapchat, Insta, (Terminate), Snapchat, Insta, Insta:Bellwood (</li>
+<li>First call ☎️ "Mere mummy papa subha walk pr jaate hai"</li>
+<li>First date 🌸 "Oye tu sch mea mere college ke paas aya hua hai"</li>
+<li>First long walk 🚶‍♂️ "Tera haath h ya patthar"</li>
+<li>First hand hold 🤝 "Tera shoulder bahut cozy hai"</li>
+<li>First hug 🤗 "Teri heart beat match ho rahi h mere se"</li>
+<li>First kiss 😘 "Aakashi niche aayega?"</li>
+<li>"I love you" ❤️ "I see forever in your eyes" </li>
+</ul>
+
+<!-- 💕 Hearts -->
+<script>
+function createHeart(){
+ const heart=document.createElement("div");
+ heart.innerHTML="💖";
+ heart.style.position="fixed";
+ heart.style.left=Math.random()*100+"vw";
+ heart.style.top="-10px";
+ heart.style.fontSize="24px";
+ heart.style.animation="fall 5s linear";
+ document.body.appendChild(heart);
+ setTimeout(()=>heart.remove(),5000);
+}
+setInterval(createHeart,300);
+const style=document.createElement('style');
+style.innerHTML=`@keyframes fall { to { transform: translateY(110vh); opacity:0; }}`;
+document.head.appendChild(style);
+</script>
+
+<a href="index.html">⬅ Back Home</a>
+
+</body>
+</html>
